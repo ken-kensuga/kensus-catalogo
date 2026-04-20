@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 export const EcommerceShowcase = () => (
   <section className="py-20 px-6 max-w-7xl mx-auto border-t border-stone-800">
